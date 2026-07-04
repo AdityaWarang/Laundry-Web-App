@@ -44,7 +44,7 @@ This project was developed as a frontend web development assignment to strengthe
 
 ## 🌐 Live Demo
 
-https://laundry-web-application.netlify.app/
+https://responsive-laundry-web-application.netlify.app/
 
 ⭐ If you like this project, consider giving it a star on GitHub!
 
