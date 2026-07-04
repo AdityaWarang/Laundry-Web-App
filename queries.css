@@ -1,159 +1,242 @@
-@media (width <= 1280px){
-    .left{
-        font-size: 70%;
+/* ============================= */
+/* 1280px */
+/* ============================= */
+@media (max-width: 1280px) {
+
+    .navbar {
+        margin: 30px 60px;
     }
-    .left h1{
-        font-size: 2.2rem;
+
+    .hero {
+        margin: 20px 60px;
+        gap: 40px;
     }
-    .img-1{
-        height: 90%;
-        margin-bottom: 50px;
+
+    .img-1 {
+        width: 420px;
+        height: auto;
+        max-width: 100%;
     }
-    .username{
-        width: 12%;
-        padding-bottom: 10px;
+
+    .booking-container {
+        width: 95%;
     }
-    .button{
-        margin-bottom: 20px;
+
+    .features {
+        width: 95%;
     }
-    .features{
-        margin-top: -80px;
-    }
-    .navbar{
-        margin: 30px 100px;
-    }
-    .hero{
-        margin: -20px 150px;
+
+    footer {
+        width: 95%;
     }
 }
 
-@media(width <= 1024px){
-    .img-1{
-        width: 300px;
-        height: 350px;
+
+/* ============================= */
+/* 1024px */
+/* ============================= */
+@media (max-width:1024px) {
+
+    .navbar {
+        margin: 20px 30px;
     }
-    .about{
+
+    .hero {
+        margin: 20px 30px;
+        gap: 30px;
+    }
+
+    .left h1 {
+        font-size: 2rem;
+    }
+
+    .left h2 {
         font-size: 1rem;
-        gap: 15px;
     }
-    .username{
-        width: 20%;
+
+    .button {
+        width: 220px;
+        height: 55px;
     }
+
+    .img-1 {
+        width: 320px;
+        height: auto;
+    }
+
+    .booking-container {
+        flex-direction: column;
+    }
+
+    .booking-left,
+    .booking-right {
+        width: 100%;
+        border-left: none;
+    }
+
+    .booking-right {
+        border-top: 1px solid #ddd;
+    }
+
+    .subscribe {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .subscribe h2 {
+        font-size: 2.5rem;
+    }
+
+    footer {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+}
+
+
+/* ============================= */
+/* 768px */
+/* ============================= */
+@media (max-width:768px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        margin: 20px;
+        gap: 20px;
+    }
+
+    .about {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+        margin: 20px;
+    }
+
+    .left {
+        align-items: center;
+    }
+
     .left h1 {
         font-size: 1.8rem;
     }
-    .left h2{
+
+    .left h2 {
         font-size: 1rem;
     }
-    .hero {
-        margin: -20px 70px;
+
+    .button {
+        margin: 0;
+        width: 220px;
     }
-    .ach-1{
-        font-size: 40px;
+
+    .img-1 {
+        width: 90%;
+        max-width: 350px;
+        height: auto;
     }
-    .ach-2{
-        font-size: 20px;
+
+    .achievements {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px 0;
     }
-    .ach-3{
-        font-size: 15px;
+
+    .features {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
     }
-    .booking-container{
-        width: 95%;
-        margin-top: -20px;
+
+    .service-row {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
     }
-    .add-btn{
-        width: 70px;
+
+    .row-input {
+        flex-direction: column;
     }
-    .remove-btn{
-        width: 80px;
+
+    .inp-column {
+        flex-direction: column;
     }
-    .subscribe-text h2{
-        font-size: 3rem;
+
+    .subscribe-form input,
+    .subscribe-form button {
+        width: 100%;
     }
-    .footer-column h3{
-        font-size: 1.6rem;
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
     }
 }
 
-@media(width <= 768px){
-    .inp-column{
-        display: flex;
-        flex-direction: column;
+
+/* ============================= */
+/* 480px */
+/* ============================= */
+@media (max-width:480px) {
+
+    .logo {
+        width: 70px;
     }
-    .navbar {
-        margin: 20px 40px;
-    }
-    .about {
-        font-size: 0.9rem;
-        gap: 15px;
-    }
-    .hero {
-        margin: -5px 10px;
-    }
-    .img-1{
-        height: 350px;
-    }
-    .left h1{
-        font-size: 1.7rem;
-    }
-    .left h2{
-        font-size: 0.9rem;
-    }
-    .button{
-        margin-left: 90px;
+
+    .username {
         width: 120px;
+        height: auto;
+        padding: 10px;
     }
-    .service-info{
+
+    .left h1 {
+        font-size: 1.5rem;
+    }
+
+    .left h2 {
+        font-size: .9rem;
+    }
+
+    .button {
+        width: 180px;
         font-size: 1rem;
     }
-    .add-btn{
-        width: 50px;
-        height: 36px;
+
+    .subscribe h2 {
+        font-size: 1.8rem;
     }
-    .remove-btn{
-        width: 60px;
-        height: 40px;
+
+    .ach-1 {
+        font-size: 2rem;
     }
-    .booking-left{
-        padding: 5px;
+
+    .ach-2 {
+        font-size: 1.1rem;
     }
-    .service-row span{
-        display: flex;
-        flex-direction: column;
-        line-height: 15px;
-        font-size: 13px;
+
+    .ach-3 {
+        font-size: .9rem;
     }
-    .features h4{
-        font-size: 20px;
+
+    .booking-left,
+    .booking-right {
+        padding: 15px;
     }
-    .features{
-        gap: 20px;
-    }
-    .subscribe-text h2{
-        font-size: 40px;
-    }
-    .footer-column h3{
-        font-size: 1.2rem;
-        font-weight: 900;
-        margin-bottom: 10px;
-    }
-    .footer-column h4 {
-        font-size: 1.2rem;
-        font-weight: 500;
-    }
-    footer{
-        width: 95%;
-    }
-    .footer-column p{
-        font-size: 13px;
-    }
-    .footer-column a{
-        font-size: 13px;
-        line-height: 8px;
-    }
-    #icon{
-        font-size: 20px;
-        display: flex;
-        margin-left: 24px;
+
+    .add-btn,
+    .remove-btn {
+        width: 100%;
     }
 }
