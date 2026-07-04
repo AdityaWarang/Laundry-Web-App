@@ -1,0 +1,348 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 150px;
+    justify-content: space-between;
+}
+.about{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    font-size: large;
+}
+.about a{
+    text-decoration: none;
+    color: rgb(0, 153, 255);
+    transition: ease-in;
+}
+.about a:hover{
+    border-bottom: 2px solid gray;
+    transform: translatey(-3px);
+}
+.logo{
+    width: 8vw;
+    margin-top: -10px;
+}
+.username{
+    height: 4vh;
+    width: 6vw;
+    background-color: rgb(0, 153, 255);
+    color: white;
+    text-align: center;
+    padding-top: 7px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+.username:hover{
+    background-color: black;
+    font-weight: 600;
+    transform: translatey(-3px);
+}
+.hero{
+    display: flex;
+    flex-direction: row;
+    margin: -20px 200px;
+}
+.left a{
+    text-decoration: none;
+    color: white;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    text-align: start;
+}
+.one{
+    font-size: 50px;
+    color: rgba(0, 0, 0, 0.705);
+}
+.four{
+    font-size: 50px;
+    color: rgba(0, 0, 0, 0.705);
+}
+.two{
+    color: rgb(0, 162, 255);
+    font-size: 50px;
+}
+.button{
+    height: 9vh;
+    width: 19vw;
+    background-color: rgb(0, 153, 255);
+    border-radius: 25px;
+    color: white;
+    border-color: rgb(0, 153, 255);
+    font-size: larger;
+    border: none;
+}
+.achievements-footer{
+    background-color: rgb(0, 153, 255);
+    min-height: 20vh;
+    margin-top: 17px;
+}
+.achievements{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    min-height: 20vh;
+    align-items: center;
+}
+.ach-1{
+    font-size: 3.4rem;
+}
+.ach-2{
+    font-size: 25px;
+    font-weight: 600;
+}
+.ach-3{
+    font-size: 18px;
+}
+.ach-1:hover,
+.ach-2:hover,
+.ach-3:hover{
+    transform: translatey(-4px)
+}
+/*  */
+.remove-btn{
+    border-radius: 8px;
+    background-color: white;
+    color: red;
+    border: 2px solid black;
+    font-weight: 500;
+    padding: 7px 12px;
+    margin-right: 8px;
+    font-size: 12px;
+}
+.remove-btn:hover {
+    opacity: 0.8;
+    transform: translateY(-4px);
+}
+.add-btn{
+    border-radius: 8px;
+    background-color: #39A8F2;
+    color: white;
+    padding: 7px 12px;
+    font-size: 12px;
+    border: none;
+}
+.book-btn{
+    border: none;
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: rgb(0, 153, 255);
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 500;
+    border-radius: 19px;
+}
+.add-btn:hover,
+.book-btn:hover,
+.button:hover {
+    opacity: 0.85;
+    transform: translateY(-3px);
+}
+.btn-sub,
+.button {
+    cursor: pointer;
+    transition: 0.3s;
+}
+.add-items{
+    margin-top: 30px;
+    color: rgb(0, 153, 255);
+    font-size: 1.2rem;
+    font-weight: 900;
+}
+.booking-section{
+    padding: 70px 0;
+}
+.booking-container{
+    width: 80%;
+    margin: auto;
+    display: flex;
+}
+.booking-left{
+    width: 70%;
+    padding: 35px;
+}
+.booking-right{
+    width: 40%;
+    border-left: 1px solid black;
+    padding: 25px;
+    min-height: 50vh;
+}
+.service-info{
+    color: gray;
+    margin: 10px 0 25px;
+}
+.service-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+.price{
+   color: rgb(0, 153, 255);
+}
+table{
+    width: 100%;
+    font-size: 14px;
+    max-height: 50vh;
+}
+table th,
+table td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+.table-heading{
+    margin-bottom: 12px;
+   text-align: center;
+}
+.total{
+    display: flex;
+    justify-content: space-between;
+    margin: 25px 0;
+}
+.booking-right input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 12px;
+    border: 1px solid black;
+}
+.row-input{
+    display: flex;
+    gap: 10px;
+}
+/*  */
+.newsletter{
+    min-height: 600px;
+}
+.features{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 50px 0;
+}
+.feature h4{
+    margin: 10px 0;
+    font-size: 1.5rem;
+}
+.feature p{
+    font-size: 14px;
+    color: gray;
+}
+.subscribe{
+    width: 100%;
+    min-height: 250px;
+    background: rgb(0, 153, 255);
+    padding: 35px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.subscribe h2{
+    font-size: 58px;
+}
+.inp-column{
+    display: flex;
+    gap: 20px;
+}
+.subscribe-form input{
+    padding: 12px;
+    width: 220px;
+    border: none;
+    border-radius: 8px;
+}
+.subscribe-form button{
+    width: 220px;
+    padding: 12px 30px;
+    margin: 15px 0;
+    background: white;
+    color: #39A8F2;
+    border: none;
+    font-weight: 600;
+    text-align: start;
+    border-radius: 8px;
+}
+footer{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 45px 0;
+}
+.footer-column{
+    display: flex;
+    flex-direction: column;
+}
+.footer-column h4{
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+.footer-column a{
+    text-decoration: none;
+    color: #555;
+    margin-bottom: 8px;
+}
+.footer-column p{
+    color: gray;
+    margin-bottom: 8px;
+}
+.footer-column h3{
+    font-size: 35px;
+}
+.success-message{
+    margin-top: 25px;
+    color: green;
+    font-weight: bold;
+    text-align: center;
+}
+.feature{
+    transition: 0.3s;
+}
+.feature:hover{
+    transform: translateY(-8px);
+}
+.service-row{
+    transition: 0.3s;
+}
+.service-row:hover{
+    background: #f7f7f7;
+}
+html{
+    scroll-behavior: smooth;
+}
+.imp-links:hover{
+    transform: translateY(-3px);
+    color: #39A8F2;
+    font-weight: 900;
+}
+.ins:hover{
+    color: purple;
+    transform: translateY(-3px);
+}
+.fb:hover{
+    color: blue;
+    transform: translateY(-3px);
+}
+.tw:hover{
+    color: #39A8F2;
+    transform: translateY(-3px);
+}
+.yt:hover{
+    color: red;
+    transform: translateY(-3px);
+}
+ion-icon{
+    font-size: 23px;
+}

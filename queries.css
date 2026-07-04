@@ -1,0 +1,159 @@
+@media (width <= 1280px){
+    .left{
+        font-size: 70%;
+    }
+    .left h1{
+        font-size: 2.2rem;
+    }
+    .img-1{
+        height: 90%;
+        margin-bottom: 50px;
+    }
+    .username{
+        width: 12%;
+        padding-bottom: 10px;
+    }
+    .button{
+        margin-bottom: 20px;
+    }
+    .features{
+        margin-top: -80px;
+    }
+    .navbar{
+        margin: 30px 100px;
+    }
+    .hero{
+        margin: -20px 150px;
+    }
+}
+
+@media(width <= 1024px){
+    .img-1{
+        width: 300px;
+        height: 350px;
+    }
+    .about{
+        font-size: 1rem;
+        gap: 15px;
+    }
+    .username{
+        width: 20%;
+    }
+    .left h1 {
+        font-size: 1.8rem;
+    }
+    .left h2{
+        font-size: 1rem;
+    }
+    .hero {
+        margin: -20px 70px;
+    }
+    .ach-1{
+        font-size: 40px;
+    }
+    .ach-2{
+        font-size: 20px;
+    }
+    .ach-3{
+        font-size: 15px;
+    }
+    .booking-container{
+        width: 95%;
+        margin-top: -20px;
+    }
+    .add-btn{
+        width: 70px;
+    }
+    .remove-btn{
+        width: 80px;
+    }
+    .subscribe-text h2{
+        font-size: 3rem;
+    }
+    .footer-column h3{
+        font-size: 1.6rem;
+    }
+}
+
+@media(width <= 768px){
+    .inp-column{
+        display: flex;
+        flex-direction: column;
+    }
+    .navbar {
+        margin: 20px 40px;
+    }
+    .about {
+        font-size: 0.9rem;
+        gap: 15px;
+    }
+    .hero {
+        margin: -5px 10px;
+    }
+    .img-1{
+        height: 350px;
+    }
+    .left h1{
+        font-size: 1.7rem;
+    }
+    .left h2{
+        font-size: 0.9rem;
+    }
+    .button{
+        margin-left: 90px;
+        width: 120px;
+    }
+    .service-info{
+        font-size: 1rem;
+    }
+    .add-btn{
+        width: 50px;
+        height: 36px;
+    }
+    .remove-btn{
+        width: 60px;
+        height: 40px;
+    }
+    .booking-left{
+        padding: 5px;
+    }
+    .service-row span{
+        display: flex;
+        flex-direction: column;
+        line-height: 15px;
+        font-size: 13px;
+    }
+    .features h4{
+        font-size: 20px;
+    }
+    .features{
+        gap: 20px;
+    }
+    .subscribe-text h2{
+        font-size: 40px;
+    }
+    .footer-column h3{
+        font-size: 1.2rem;
+        font-weight: 900;
+        margin-bottom: 10px;
+    }
+    .footer-column h4 {
+        font-size: 1.2rem;
+        font-weight: 500;
+    }
+    footer{
+        width: 95%;
+    }
+    .footer-column p{
+        font-size: 13px;
+    }
+    .footer-column a{
+        font-size: 13px;
+        line-height: 8px;
+    }
+    #icon{
+        font-size: 20px;
+        display: flex;
+        margin-left: 24px;
+    }
+}

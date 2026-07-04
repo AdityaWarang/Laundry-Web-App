@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry Services</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="queries.css">
+</head>
+
+<body>
+
+     <header data-aos="fade-in" data-aos-duration="2000">
+
+    <nav class="navbar" id="navbar">
+       
+            <img data-aos="zoom-in-up" data-aos-duration="2000" class="logo" src="https://img.magnific.com/free-vector/laundry-washer-logo_331749-692.jpg?semt=ais_hybrid&w=740&q=80"
+                alt="laundry-logo">
+        
+        <div>
+            <ul class="about">
+                <a href="#navbar">Home</a>
+                <a href="#booking">Services</a>
+                <a href="#contact">About us</a>
+                <a href="#contact">Contact us</a>
+            </ul>
+        </div>
+
+        <div class="username">
+            Username
+        </div>
+
+    </nav>
+
+    <div class="hero" id="hero">
+
+        <div class="left">
+
+            <h1 class="one">Revitalize Your</h1>
+
+            <h1 class="four">Clothes With Experts</h1>
+
+            <h1 class="two">Laundry Services!</h1>
+
+            <h2>From premium dry cleaning to swift wash and fold, we deliver care and convenience. Schedule a pickup and
+                rediscover the freshness of your clothes today!
+            </h2>
+            <button class="button" ><a href="#booking">Book a Service today!</a></button>
+
+        </div>
+        <div class="right">
+            <img class="img-1" data-aos="zoom-in-up" data-aos-duration="2000" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYfL2yGxPu18D_vDpuzbJOOC-R3sXuSAzelH1mYbteyg&s=10"
+                \ alt="laundry image" height="510px">
+       </div>
+
+    </div>
+    <div class="achievements-footer" id="achievements">
+        <ul class="achievements">
+            <li class="ach-1">Our Achievements</li>
+            <li class="ach-2">15+ <p class="ach-3"> Laundry Services</p></li>
+            <li class="ach-2">240+ <p class="ach-3">Happy Customers</p></li>
+            <li class="ach-2">2+ Years <p class="ach-3">Experience</p></li>
+        </ul>
+    </div>
+    </header>
+
+    <section class="booking-section" id="booking" data-aos="fade-in" data-aos-duration="2000" > 
+
+        <div class="booking-container">
+
+                <div class="booking-left">   
+                <h2>Our Services</h2>
+    
+                <p class="service-info">
+                    Click on the Add To Cart button to add the services to your cart.
+                </p>
+    
+                <div class="service-row">
+                    <span id="item-1"> Dry Cleaning <b class="price" id="price-1">200.00</b></span>
+    
+                    <div>
+                        <button id="remove-1" class="remove-btn">Remove Item</button>
+                        <button id="add-1" class="add-btn">Add Item</button>
+                    </div>
+                </div>
+    
+                <div class="service-row">
+                    <span id="item-2"> Wash & Fold <b class="price" id="price-2">100.00</b></span>
+    
+                    <div>
+                        <button id="remove-2" class="remove-btn">Remove Item</button>
+                        <button id="add-2" class="add-btn">Add Item</button>
+                    </div>
+                </div>
+    
+                <div class="service-row">
+                    <span id="item-3"> Ironing <b class="price" id="price-3">30.00</b></span>
+    
+                    <div>
+                        <button id="remove-3" class="remove-btn">Remove Item</button>
+                        <button id="add-3" class="add-btn">Add Item</button>
+                    </div>
+                </div>
+    
+                <div class="service-row">
+                    <span id="item-4"> Stain Removal <b class="price" id="price-4">500.00</b></span>
+    
+                    <div>
+                        <button id="remove-4" class="remove-btn">Remove Item</button>
+                        <button id="add-4" class="add-btn">Add Item</button>
+                    </div>
+                </div>
+    
+                <div class="service-row">
+                    <span id="item-5"> Leather & Suede Cleaning <b class="price" id="price-5">999.00</b></span>
+    
+                    <div>
+                        <button id="remove-5" class="remove-btn">Remove Item</button>
+                        <button id="add-5" class="add-btn">Add Item</button>
+                    </div>
+                </div>
+    
+                <div class="service-row">
+                    <span id="item-6"> Wedding Dress Cleaning <b class="price" id="price-6">2800.00</b></span>
+    
+                    <div>
+                        <button id="remove-6" class="remove-btn">Remove Item</button>
+                        <button id="add-6" class="add-btn">Add Item</button>
+                    </div>
+                </div>
+    
+                <p class="add-items">
+                    + Add the items to the cart and book now
+                </p>   
+            </div>
+    
+            <div class="booking-right">
+                        <h3 class="table-heading">Added Items</h3>
+                <table id="cart-table">    
+
+    
+                    <tr >
+                        <th id="sno">S.No</th>
+                        <th id="sname">Service Name</th>
+                        <th id="sprice">Price</th>
+                    </tr>
+                    <tbody id="cart-table"></tbody>
+    
+                </table>
+    
+                <div class="total">
+                    <span>Total Amount</span>
+                    <span id="total">0</span>
+                </div>   
+                <hr>   <br>
+                <h3>Book Now</h3>
+    <form action="#achievements">
+                <input type="text" id="name" placeholder="Full Name" required>
+    
+                <div class="row-input">
+    
+                    <input type="email" id="email" placeholder="Email" required>
+    
+                    <input type="text" id="phone" placeholder="Phone Number" required>
+    
+                </div>
+    
+               <input type="submit" name="submit" class="book-btn" id="book" value="Book Now">
+
+                <div id="booking-message" class="success-message"></div>
+                </form>
+            </div>   
+        </div>   
+    </section>
+
+    <section class="newsletter" id="contact" data-aos="fade-in" data-aos-duration="2000">   
+        <div class="features">
+
+            <div data-aos="zoom-in-up" data-aos-duration="2000" class="feature">
+                <h4>Premium Services</h4>
+                <p>Professional laundry solutions.</p>
+            </div>
+    
+            <div data-aos="zoom-in-up" data-aos-duration="2000" class="feature">
+                <h4>Quick Support</h4>
+                <p>24/7 customer support.</p>
+            </div>
+    
+            <div data-aos="zoom-in-up" data-aos-duration="2000" class="feature">
+                <h4>Hassle Free Delivery</h4>
+                <p>Pickup & doorstep delivery.</p>
+            </div>
+    
+            <div data-aos="zoom-in-up" data-aos-duration="2000" class="feature">
+                <h4>Affordable Prices</h4>
+                <p>Best quality at low prices.</p>
+            </div>    
+        </div>
+    
+        <div class="subscribe">   
+            <div class="subscribe-text">
+                <h2>Subscribe to our newsletter.</h2>
+            </div>
+    
+            <form class="subscribe-form">
+              <div class="inp-column">
+                <input type="text" id="sub-name" placeholder="Full Name">
+    
+                <input type="email" id="sub-email" placeholder="Email">
+              </div>
+                <button class="btn-sub">Subscribe</button>  
+                <p id="subscribeMessage" class="success-message"></p>
+            </form>   
+        </div>
+    
+        <footer> 
+
+            <div class="footer-column">
+                <h3 data-aos="zoom-in-up" data-aos-duration="2000">Logo</h3>   
+                <p>
+                    Laundry Service <br>     Fast, Affordable & Reliable.
+                </p>    
+            </div>
+    
+            <div class="footer-column">    
+                <h4 data-aos="zoom-in-up" data-aos-duration="2000" class="ilink">Important Links</h4>    
+                <a href="#hero" class="imp-links">About Us</a>
+                <a href="#contact" class="imp-links">Contact Us</a>
+                <a href="#" class="imp-links">Privacy Policy</a>
+                <a href="#" class="imp-links">Terms of Service</a>   
+            </div>
+    
+            <div class="footer-column">   
+                <h4 data-aos="zoom-in-up" data-aos-duration="2000">Contact</h4>    
+                <p>mail@example.com</p>
+                <p>+91 9876543210</p>  
+            </div>
+    
+            <div class="footer-column">   
+                <h4 data-aos="zoom-in-up" data-aos-duration="2000">Follow Us</h4>   
+                <p>    
+                    <ion-icon data-aos="slide-left" data-aos-duration="2000" id="icon" class="ins" name="logo-instagram"></ion-icon>
+                    <ion-icon data-aos="slide-left" data-aos-duration="2000" id="icon" class="fb"  name="logo-facebook"></ion-icon>
+                    <ion-icon data-aos="slide-left" data-aos-duration="2000" id="icon" class="tw" name="logo-twitter"></ion-icon>
+                    <ion-icon data-aos="slide-left" data-aos-duration="2000" id="icon" class="yt" name="logo-youtube"></ion-icon>
+                </p>  
+            </div>    
+        </footer>    
+    </section>
+
+
+    
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+<script>
+    $(document).ready(function () {
+        // Add smooth scrolling to all links
+        $("a").on('click', function (event) {
+
+            // Make sure this.hash has a value before overriding default behavior
+            if (this.hash !== "") {
+                // Prevent default anchor click behavior
+                event.preventDefault();
+
+                // Store hash
+                var hash = this.hash;
+
+                // Using jQuery's animate() method to add smooth page scroll
+                // The optional number (800) specifies the number of milliseconds it takes to scroll to the specified area
+                $('html, body').animate({
+                    scrollTop: $(hash).offset().top
+                }, 800, function () {
+
+                    // Add hash (#) to URL when done scrolling (default click behavior)
+                    window.location.hash = hash;
+                });
+            } // End if
+        });
+    });
+</script>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<script src="script.js"></script>
+</body>
+
+</html>
